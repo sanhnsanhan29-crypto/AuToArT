@@ -1,0 +1,202 @@
+/* Container Background */
+.login-container {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e7eb 100%);
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInBg 1s ease forwards;
+}
+
+/* Login Card */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffffcc;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: slideUp 0.8s ease forwards;
+}
+
+/* Tilt on hover */
+.login-card:hover {
+  transform: rotateY(5deg) rotateX(3deg) scale(1.02);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading & Subtitles */
+.welcome-title {
+  color: #1f2937; /* dark gray */
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  color: #4b5563; /* lighter gray */
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* Form Labels */
+.form-label {
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Inputs */
+.custom-input {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  color: #111827;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+  background: #ffffff;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.25);
+  outline: none;
+  color: #111827;
+}
+
+.custom-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Input Icon & Eye Button */
+.input-icon, .eye-btn {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  color: #6b7280;
+  padding: 12px 16px;
+  transition: all 0.3s ease;
+}
+
+.eye-btn:hover, .input-icon:hover {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* Buttons */
+.signin-btn {
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signin-btn:hover {
+  background: linear-gradient(135deg, #059669 0%, #2563eb 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Forgot / Signup Links */
+.forgot-password, .create-account {
+  color: #10b981;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.forgot-password:hover, .create-account:hover {
+  color: #3b82f6;
+  transform: translateY(-1px);
+}
+
+/* Divider Text */
+.or-text {
+  color: #6b7280;
+  font-size: 14px;
+  position: relative;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.or-text::before,
+.or-text::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 1px;
+  background: #d1d5db;
+}
+
+.or-text::before {
+  left: -70px;
+}
+
+.or-text::after {
+  right: -70px;
+}
+
+/* Social Buttons */
+.social-btn {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px;
+  width: 100%;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background: #e5e7eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Checkbox */
+.custom-checkbox {
+  accent-color: #4f46e5;
+}
+
+/* Animations */
+@keyframes fadeInBg {
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    margin: 20px;
+    padding: 24px;
+  }
+}
